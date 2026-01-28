@@ -1,0 +1,5 @@
+google-generativeai==0.7.2
+pvporcupine==3.0.2
+pvrecorder==1.2.1
+SpeechRecognition==3.10.1
+pygame==2.6.1
